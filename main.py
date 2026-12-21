@@ -17,3 +17,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line: giving up sounds funnier when it is organised.
+# The succulent has apparently made a will, which means the
+# windowsill has seen things, and this plant has read the
+# paperwork and accepted its fate with terrible calm.
